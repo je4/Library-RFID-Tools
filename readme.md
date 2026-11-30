@@ -1,3 +1,5 @@
+Archived Repository. Please go to https://github.com/Open-LibraryConnect/rfid-java
+
 # Library RFID Tools
 
 **Library RFID Tools** is a modernized Java-based multi-module software suite and hardware integration toolkit for library RFID management, ISO 15693 tag processing, FEIG electronic RFID reader control, and automated dynamic X.509 certificate management (MiniVault mTLS).
